@@ -4,7 +4,7 @@
   "description": "A simple browser based blockchain client",
   "main": "",
   "scripts": {
-    "build": "./node_modules/webpack/bin/webpack.js"
+    "build": "node init && ./node_modules/webpack/bin/webpack.js"
   },
   "repository": {
     "type": "git",
